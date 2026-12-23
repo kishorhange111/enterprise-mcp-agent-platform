@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-A multi-tenant Model Context Protocol (MCP) server and agent runtime built the way a Forward Deployed Engineer would ship it into a customer environment: every tool call is tenant-scoped, authorised, guarded, audited and evaluable.
+A multi-tenant Model Context Protocol (MCP) server and agent runtime built the way an AI engineer would ship it into a customer environment: every tool call is tenant-scoped, authorised, guarded, audited and evaluable.
 
 **Author:** Kishor Hange
 
